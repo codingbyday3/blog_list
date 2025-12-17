@@ -1,0 +1,11 @@
+POST http://localhost:3001/api/blogs
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Ik1DaGFuIiwiaWQiOiI2OTNmZjY3M2QyYjQxYjBjZmU5YzZiNTIiLCJpYXQiOjE3NjU5NjI1ODB9.QMEnaWY7o-p2yzFukKVBvI3TAW7rfZHLq9G3ivw0-5A
+
+{
+    "title": "Middleware is nice",
+    "author": "Michael Chan",
+    "url": "http://blog.cleancoder.com/uncle-bob/2017/05/05/TestDefinitions.htmll",
+    "likes": 10
+
+}
